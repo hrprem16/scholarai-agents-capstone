@@ -1,0 +1,28 @@
+2025-11-17 22:35:21,124 - __main__ - INFO - ScholarAI initialized successfully
+2025-11-17 22:37:33,700 - __main__ - INFO - ScholarAI initialized successfully
+2025-11-17 22:37:33,700 - __main__ - INFO - ================================================================================
+2025-11-17 22:37:33,700 - __main__ - INFO - Starting research workflow for topic: Artificial Intelligence
+2025-11-17 22:37:33,700 - __main__ - INFO - ================================================================================
+2025-11-17 22:37:33,700 - __main__ - INFO - ResearcherAgent starting research on: Artificial Intelligence
+2025-11-17 22:37:33,703 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-17 22:37:48,212 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-17 22:37:48,221 - __main__ - INFO - ResearcherAgent completed research on: Artificial Intelligence
+2025-11-17 22:37:48,221 - __main__ - INFO - VerifierAgent starting verification
+2025-11-17 22:37:48,221 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-17 22:37:56,609 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-17 22:37:56,610 - __main__ - INFO - VerifierAgent completed verification
+2025-11-17 22:37:56,610 - __main__ - INFO - SynthesizerAgent starting synthesis
+2025-11-17 22:37:56,611 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-17 22:38:11,865 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-17 22:38:11,868 - __main__ - INFO - SynthesizerAgent completed synthesis
+2025-11-17 22:38:11,868 - __main__ - INFO - QuizGeneratorAgent starting quiz generation
+2025-11-17 22:38:11,868 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2025-11-17 22:38:21,285 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent "HTTP/1.1 200 OK"
+2025-11-17 22:38:21,288 - __main__ - INFO - QuizGeneratorAgent completed quiz generation
+2025-11-17 22:38:21,288 - evaluation - INFO - Research evaluation: 100/100 (A)
+2025-11-17 22:38:21,288 - evaluation - INFO - Verification evaluation: 100/100 (A)
+2025-11-17 22:38:21,289 - evaluation - INFO - Study guide evaluation: 100.0/100 (A)
+2025-11-17 22:38:21,289 - evaluation - INFO - Quiz evaluation: 130/100 (A)
+2025-11-17 22:38:21,290 - evaluation - INFO - Overall evaluation: 104.5/100 (A) - Excellent
+2025-11-17 22:38:21,290 - __main__ - INFO - Research workflow completed for: Artificial Intelligence
+2025-11-17 22:38:21,293 - __main__ - INFO - Results saved to: research_results_20251117_223821.json
