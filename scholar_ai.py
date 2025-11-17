@@ -365,8 +365,11 @@ def main():
     scholar = ScholarAI()
 
     # Example: Research a topic
-    topic = "Artificial Intelligence"
-    print(f"Using topic: {topic}")
+    topic = input("\nEnter a topic to research: ").strip()
+
+    if not topic:
+        topic = "Photosynthesis in plants"  # Default topic
+        print(f"Using default topic: {topic}")
 
     # Run the research workflow
     results = scholar.research_topic(topic, include_quiz=True)
